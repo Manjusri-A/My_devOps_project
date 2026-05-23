@@ -1,0 +1,14 @@
+trigger:
+- main
+
+pool:
+  vmImage: ubuntu-latest
+
+steps:
+- script: echo "Hello Manju! My first Azure DevOps pipeline is running."
+  displayName: 'Run First Pipeline'
+
+- script: |
+    echo "Listing files in repository"
+    ls
+  displayName: 'Show Files'
